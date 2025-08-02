@@ -120,7 +120,3 @@ npm run dev
 cd reactApp
 npm run build
 ```
-
-## Contact
-
-For any questions or feedback, please contact [jdcastano06](https://github.com/jdcastano06).
